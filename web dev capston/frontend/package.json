@@ -1,0 +1,9 @@
+{
+  "name": "taskflow-frontend",
+  "version": "1.0.0",
+  "description": "TaskFlow - Team Project Management App Frontend",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
